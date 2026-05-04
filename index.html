@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPN Enterprises</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f0f2f5; }
+    header { background: linear-gradient(90deg,#ff512f,#dd2476); color:white; padding:30px; text-align:center; }
+    header h1 { margin:0; font-size:36px; }
+    nav { background:#222; padding:12px; text-align:center; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#ff512f; }
+    section { padding:30px; }
+    h2 { text-align:center; color:#333; }
+
+    .services, .gallery { 
+      display:grid; 
+      grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); 
+      gap:20px; 
+    }
+
+    .box {
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .gallery img {
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    .contact {
+      text-align:center;
+      font-size:18px;
+    }
+
+    footer {
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+
+    .btn {
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 20px;
+      background:#25D366;
+      color:white;
+      border-radius:6px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>JPN Enterprises</h1>
+  <p>Creative Signage | Engraving | Fabrication</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section>
+  <h2>Welcome to JPN Enterprises</h2>
+  <p style="text-align:center;">We provide professional LED signage, engraving, fabrication and custom design services for your business needs.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="box">Laser Engraving</div>
+    <div class="box">LED Sign Boards</div>
+    <div class="box">Acrylic & SS Letters</div>
+    <div class="box">Wood Carving</div>
+    <div class="box">Custom Gift Items</div>
+    <div class="box">Fabrication Work</div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Our Work</h2>
+  <div class="gallery">
+    <img src="https://source.unsplash.com/400x300/?signboard" alt="">
+    <img src="https://source.unsplash.com/400x300/?led-sign" alt="">
+    <img src="https://source.unsplash.com/400x300/?engraving" alt="">
+    <img src="https://source.unsplash.com/400x300/?wood-carving" alt="">
+    <img src="https://source.unsplash.com/400x300/?neon-sign" alt="">
+    <img src="https://source.unsplash.com/400x300/?fabrication" alt="">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p>📞 Phone: +91 XXXXX XXXXX</p>
+    <p>📍 Address: Your Business Location</p>
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 JPN Enterprises | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
